@@ -92,15 +92,14 @@ As video processing is a heavy task, we should do it in the background thread.
         `super.onPostExecute(o);`
     `}`
 
+
     `private void initVideoRecorder(String path) {`
         `try {`
 `//            ffmpeg filter for sepia`
             `filter = new FFmpegFrameFilter("colorchannelmixer=.393:.769:.189:0:.349:.686:.168:0:.272:.534:.131", VIDEO_GRABBER.getImageWidth(), VIDEO_GRABBER.getImageHeight());`
-
             `videoRecorder = FFmpegFrameRecorder.createDefault(path, VIDEO_GRABBER.getImageWidth(), VIDEO_GRABBER.getImageHeight());`
 
 `//            Optional if you want to change some parameter`
-
 `//            videoRecorder.setVideoCodec(avcodec.AV_CODEC_ID_H264);`
 `//            videoRecorder.setVideoCodec(VIDEO_GRABBER.getVideoCodec());`
 `//            videoRecorder.setVideoOption("preset", "ultrafast");`
