@@ -1,7 +1,7 @@
 # Permanent Video Effects
 FFmpeg is the most famous library to process videos and apply effects/filters. It is a hectic task to integrate in android but not impossible :). There are many library projects available which have precompiled FFmpeg. [Javacv](https://github.com/bytedeco/javacv) is one of them and most commonly used. It is a wrapper for [FFmpeg](https://ffmpeg.org/) and [Opencv](http://opencv.org/platforms/android.html). 
 
-#How to use it 
+# How to use it 
 
 Add following dependencies to app level build.gradle
 
@@ -84,12 +84,12 @@ As video processing is a heavy task, we should do it in the background thread. e
         }
     }
 
-##Supported video effects
+## Supported video effects
 List of all the [video effects that FFmpeg provides](https://ffmpeg.org/ffmpeg-filters.html#Video-Filters).
 ##Special Thanks to
 
 * Samuel Audet for providing [javacv](https://github.com/bytedeco/javacv)
 
-##Authored by
+## Authored by
 
 * Muhammad Umair Shafique Khan - [mumair0729@gmail.com](mumair0729@gmail.com)
