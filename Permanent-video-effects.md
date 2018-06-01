@@ -86,7 +86,8 @@ As video processing is a heavy task, we should do it in the background thread. e
 
 ## Supported video effects
 List of all the [video effects that FFmpeg provides](https://ffmpeg.org/ffmpeg-filters.html#Video-Filters).
-##Special Thanks to
+
+## Special Thanks to
 
 * Samuel Audet for providing [javacv](https://github.com/bytedeco/javacv)
 
